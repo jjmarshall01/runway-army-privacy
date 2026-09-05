@@ -93,6 +93,18 @@
 
     ul { padding-left: 1.4rem; }
 
+
+    .privacy-table-wrap { overflow-x: auto; margin-top: 1rem; }
+    .privacy-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    .privacy-table th, .privacy-table td {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    .privacy-table th { background: var(--accent-soft); }
+    .note { color: var(--muted); font-size: 0.95rem; }
+
     .contact {
       padding: 16px 18px;
       border: 1px solid var(--border);
@@ -121,7 +133,7 @@
   <main>
     <header>
       <h1>Jack J. Marshall Apps Privacy Policy</h1>
-      <p class="effective-date"><strong>Effective date:</strong> September 4, 2026</p>
+      <p class="effective-date"><strong>Effective date:</strong> September 5, 2026</p>
 
       <p class="summary">
         This Privacy Policy applies to the mobile games <strong>Runway Army</strong>
@@ -196,9 +208,8 @@
         where available.
       </p>
     </section>
-
-    <section>
-      <h2>3. Rewarded Advertising</h2>
+<section>
+      <h2>3. Rewarded Advertising and Advertising Data</h2>
       <p>
         Runway Army and Crowd Canyon may provide optional rewarded advertisements.
         You may choose to watch an advertisement to receive an in-game reward.
@@ -207,26 +218,82 @@
       </p>
 
       <p>
-        Runway Army uses Google Mobile Ads for optional rewarded advertising.
-        Crowd Canyon may also use third-party advertising services configured in
-        the distributed build.
+        Runway Army and Crowd Canyon use Google Mobile Ads for optional rewarded
+        advertising in supported distributed builds. The advertising SDK and its
+        service partners may process certain information off the device to deliver
+        advertisements, measure advertising performance, provide analytics, prevent
+        fraud, and maintain service performance.
       </p>
 
-      <p>Advertising services and participating partners may automatically process:</p>
-      <ul>
-        <li>IP-address-derived approximate location</li>
-        <li>Device or app identifiers</li>
-        <li>Advertising data, including advertisements viewed</li>
-        <li>App and advertisement interactions</li>
-        <li>Diagnostic information, including crash data</li>
-        <li>Performance information, such as launch time and responsiveness</li>
-      </ul>
+      <h3>Crowd Canyon — Current App Store Privacy Disclosure</h3>
+      <p>
+        For the current Crowd Canyon App Store build, the following data categories
+        are disclosed as collected by the third-party advertising SDK:
+      </p>
+
+      <div class="privacy-table-wrap">
+        <table class="privacy-table">
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Declared Uses</th>
+              <th>Linked to User</th>
+              <th>Used for Tracking</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Coarse Location</td>
+              <td>Third-Party Advertising; Analytics</td>
+              <td>Yes</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Device ID</td>
+              <td>Third-Party Advertising; Analytics</td>
+              <td>Yes</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Product Interaction</td>
+              <td>Third-Party Advertising</td>
+              <td>Yes</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Advertising Data</td>
+              <td>Third-Party Advertising; Analytics</td>
+              <td>Yes</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Crash Data</td>
+              <td>Analytics; App Functionality</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Performance Data</td>
+              <td>Third-Party Advertising; Analytics; App Functionality</td>
+              <td>Yes</td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="note">
+        “Linked to User” follows Apple’s App Store privacy definition, which can
+        include association with a user’s device even when the app does not require
+        a name, email address, or account.
+      </p>
 
       <p>
-        This information may be used for advertisement delivery, measurement,
-        analytics, fraud prevention, security, and service improvement. Third-party
-        providers process information according to their own privacy policies,
-        platform rules, and applicable consent choices.
+        Crowd Canyon does not declare collection of precise location, name, email
+        address, phone number, physical address, contacts, photos or videos,
+        audio recordings, payment or credit information, health or fitness data,
+        sensitive information, browsing history, search history, or user-generated
+        gameplay content through the current app configuration.
       </p>
 
       <p>
@@ -235,8 +302,7 @@
         </a>
       </p>
     </section>
-
-    <section>
+<section>
       <h2>4. Consent and Privacy Choices</h2>
       <p>
         Where required by law, platform rules, or an advertising provider, the
@@ -245,22 +311,25 @@
       </p>
       <p>
         Available choices may vary by country, state, device settings, age
-        requirements, advertising provider, and applicable law.
+        requirements, advertising provider, and applicable law. Crowd Canyon does
+        not currently provide a separate web-based privacy choices portal.
       </p>
     </section>
-
-    <section>
+<section>
       <h2>5. App Tracking Transparency</h2>
       <p>
-        The apps do not intentionally access Apple's Identifier for Advertisers
-        unless access is permitted by Apple, the device, and the user's applicable
-        settings and consent choices. If a future version uses tracking that
-        requires Apple's App Tracking Transparency permission, the applicable
-        system prompt will be presented as required.
+        For the current Crowd Canyon App Store build, the data types listed above
+        are not declared as being used for Apple-defined tracking purposes.
+        Crowd Canyon does not intentionally use those data types to track users
+        across apps or websites owned by other companies.
+      </p>
+      <p>
+        If a future version introduces tracking that requires Apple's App Tracking
+        Transparency permission, the applicable system prompt and privacy
+        disclosures will be updated as required before that tracking is used.
       </p>
     </section>
-
-    <section>
+<section>
       <h2>6. How Information Is Used</h2>
       <ul>
         <li>Operate and maintain the apps</li>
@@ -268,24 +337,25 @@
         <li>Preserve banked progression and inventory between sessions</li>
         <li>Apply Crowd Canyon's failed-run and abandoned-run save rules</li>
         <li>Provide optional rewarded advertisements and in-game rewards</li>
-        <li>Measure advertisement performance where applicable</li>
+        <li>Deliver and measure third-party advertisements</li>
+        <li>Provide advertising-related analytics</li>
         <li>Detect fraud, abuse, and invalid advertisement activity</li>
         <li>Diagnose crashes and technical problems</li>
-        <li>Improve stability and performance</li>
+        <li>Measure and improve app and advertising-SDK performance</li>
         <li>Respond to support requests</li>
       </ul>
     </section>
-
-    <section>
+<section>
       <h2>7. Sharing of Information</h2>
       <p>The developer does not sell your personal information.</p>
       <p>
         Local save data is not intentionally uploaded to a developer-operated
-        game account or cloud-save server. Information may be processed by
-        third-party advertising or platform service providers when those services
-        are used, as described above. Information may also be disclosed when
-        reasonably necessary to comply with law or legal process, protect users
-        or the public, investigate fraud or security issues, or protect legal rights.
+        game account or cloud-save server. The advertising-related data categories
+        described in Section 3 may be processed by Google Mobile Ads and its
+        service partners when rewarded advertising is used or initialized.
+        Information may also be disclosed when reasonably necessary to comply
+        with law or legal process, protect users or the public, investigate fraud
+        or security issues, or protect legal rights.
       </p>
     </section>
 
